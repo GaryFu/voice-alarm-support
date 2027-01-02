@@ -1,4 +1,6 @@
-Sprachwecker
+Bago Wecker
+Ich höre zu und erinnere dich zur richtigen Zeit.
+
 Ein Satz, mehrere Wecker.
 Uhrzeiten und Aufgaben nennen, die Vorschau anhören und nach dem Signal bestätigen. Zur Weckzeit sagt die App, was ansteht.
 

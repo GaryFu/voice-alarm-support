@@ -1,4 +1,6 @@
-Alarme vocale
+Alarme Bago
+Je vous écoute et je vous rappelle quoi faire à l’heure prévue.
+
 Une phrase, plusieurs alarmes.
 Indiquez les horaires et les tâches. Écoutez le récapitulatif, confirmez après le bip et laissez l’alarme vous rappeler quoi faire.
 

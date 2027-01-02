@@ -1,4 +1,6 @@
-Alarma de voz
+Alarma Bago
+Te escucho y te aviso cuando llegue la hora.
+
 Una frase, varias alarmas.
 Di la hora y la tarea de cada alarma. Escucha el resumen y confirma tras el tono. Cuando suene, sabrás qué hacer.
 

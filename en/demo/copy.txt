@@ -1,4 +1,6 @@
-Voice Alarm
+Bago Alarm
+You talk. I listen. When it’s time, I speak.
+
 One sentence. Several alarms.
 Name each time and task. Check what you heard, confirm after the beep, and hear what’s next when the alarm rings.
 
