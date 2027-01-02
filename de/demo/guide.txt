@@ -1,0 +1,90 @@
+Sprachwecker · 28 Beispiele für den Alltag
+
+01   Beruf
+Vor dem Aufbruch den nächsten Wecker prüfen.
+“wann weckst du mich das nächste mal”
+
+02   Beruf
+Erinnere mich um 19 Uhr 55 an die Projektbesprechung.
+
+03   Beruf
+Die Sitzung dauert länger? Die durchgestrichene Glocke pausiert alle Wecker der App. Erneutes Tippen aktiviert sie wieder.
+
+04   Beruf
+Bericht um 16:50 Uhr abschicken. Zehn Minuten für die Anhänge einplanen.
+
+05   Beruf
+Prüfen, ob Schulung und wöchentliche Sitzung zur selben Zeit gemeldet werden.
+“prüfe auf doppelte wecker”
+
+06   Beruf
+Kalenderzugriff erlauben und 15 Minuten vor dem nächsten Termin erinnern lassen.
+“erinnere mich 15 minuten vor meinem nächsten termin”
+
+07   Reisen
+Morgen um fünf Uhr dreißig aufstehen, um sechs Uhr zum Flughafen fahren, um sieben Uhr fünfundvierzig am Flugsteig anstellen.
+
+08   Reisen
+Um 16:55 Uhr zum Bahnhof aufbrechen. Zeit für die Gleissuche einrechnen.
+
+09   Reisen
+Vor der Fahrt eine eigene Nachricht aufnehmen: Ausweis, Führerschein, Zugangskarte.
+
+10   Reisen
+Am Messetag beim Aufwachen Wetter und ersten importierten Termin anhören.
+
+11   Schichtdienst
+Werktags um 06:30 Uhr aufstehen, mittwochs erst um 07:00 Uhr. Beide Regeln prüfen.
+
+12   Schichtdienst
+Arbeit am Samstag nach einem Feiertag? Vorher den regionalen Kalender prüfen.
+
+13   Schichtdienst
+Einen Tag frei? Nur den nächsten Termin überspringen.
+“überspringe nur den nächsten wecker”
+
+14   Schichtdienst
+Morgen Frühschicht. Den Wecker von 07:00 auf 06:30 Uhr vorziehen und das Datum prüfen.
+
+15   Lernen
+In der Bibliothek Vibration und sanfte Lichtimpulse wählen. Auf dem Sperrbildschirm gelten die Systemeinstellungen.
+
+16   Lernen
+Um 20:30 Uhr ein Kapitel lesen. Die Ansage anhören und den Wecker in der App per Stimme stoppen.
+
+17   Lernen
+Nach 90 Minuten an die Kontrolle des Antwortbogens erinnern lassen.
+
+18   Lernen
+Sprachkurs dienstags und donnerstags um 19 Uhr. Beide Tage auswählen.
+
+19   Lernen
+Morgen um acht Uhr fünfundfünfzig die Aufgaben verteilen, um neun Uhr die Prüfung starten, um zehn Uhr vierzig die Arbeiten einsammeln.
+
+20   Familie
+Täglich um 16 Uhr die Kinder abholen. Fahrzeit einplanen.
+
+21   Familie
+Einen Morgengruß aufnehmen und Familienaufnahmen je nach Wochentag abspielen.
+
+22   Familie
+Morgen wandern? Den Wecker eine halbe Stunde vorziehen.
+
+23   Familie
+Am Ende einer Übergangsphase alle Wecker ausschalten. Vorher die Anzahl prüfen.
+
+24   Schlaf
+Jeden Abend um einundzwanzig Uhr dreißig waschen, um zweiundzwanzig Uhr schlafen gehen.
+
+25   Schlaf
+Für acht Stunden Schlaf bis 07:00 Uhr um 23:00 Uhr ins Bett gehen und um 22:30 Uhr zur Ruhe kommen.
+
+26   Schlaf
+Eine Rechenaufgabe verhindert versehentliches Ausschalten im Halbschlaf.
+
+27   Schlaf
+20 Minuten Mittagsschlaf. Bei Bedarf um fünf Minuten verlängern.
+
+28   Schlaf
+Bei regelmäßigen Weckzeiten die gewohnte Uhrzeit verwenden.
+“weck mich morgen wie gewohnt”

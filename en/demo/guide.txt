@@ -1,0 +1,90 @@
+Voice Alarm · 28 everyday examples
+
+01   Work
+Check the next alarm before leaving home.
+“how long until my next alarm”
+
+02   Work
+Remind me at 7:51 PM to join the project review meeting.
+
+03   Work
+Meeting running late? Pause all app alarms with the crossed-out bell. Tap again to resume.
+
+04   Work
+Submit your report at 16:50. Leave ten minutes to check attachments.
+
+05   Work
+Check whether training and the weekly meeting have alarms set for the same time.
+“check for overlapping alarms”
+
+06   Work
+Allow calendar access and set a reminder 15 minutes before the next event.
+“remind me 15 minutes before my next event”
+
+07   Travel
+Tomorrow at five thirty wake me up, at six leave for the airport, at seven forty five get in line at the gate.
+
+08   Travel
+Leave for the station at 16:55. Allow time to find the platform.
+
+09   Travel
+Record a checklist for the drive: ID, licence, access pass.
+
+10   Travel
+At a trade fair, wake up to local weather and the first imported event.
+
+11   Shifts
+Wake at 06:30 on weekdays, except Wednesday at 07:00. Check both repeat rules.
+
+12   Shifts
+Working a Saturday after a holiday? Check the regional work calendar before saving.
+
+13   Shifts
+One day off. Skip the next occurrence and keep the rest.
+“let me sleep through the next alarm”
+
+14   Shifts
+Earlier shift tomorrow. Move the 07:00 alarm to 06:30 and check the date.
+
+15   Study
+In the library, switch to vibration and a soft screen pulse. Lock Screen alerts depend on system settings.
+
+16   Study
+Read a chapter at 20:30. Hear the task and stop the alarm by voice in the app.
+
+17   Study
+Set a 90-minute reminder to check your answer sheet before handing it in.
+
+18   Study
+Language class every Tuesday and Thursday at 19:00. Select both days.
+
+19   Study
+Tomorrow at eight fifty-five, hand out the papers. At nine, start the exam. At ten forty, collect the papers.
+
+20   Family
+School pickup every day at 16:00. Allow enough travel time.
+
+21   Family
+Record a good morning message and rotate family recordings by weekday.
+
+22   Family
+Going hiking? Move tomorrow’s wake-up half an hour earlier.
+
+23   Family
+Turn off all alarms when a temporary routine ends. Check the count before confirming.
+
+24   Sleep
+Every evening at nine thirty, wash up. At ten, go to bed.
+
+25   Sleep
+For eight hours of sleep before a 07:00 start, plan bedtime at 23:00 and wind down at 22:30.
+
+26   Sleep
+Choose a maths challenge to avoid stopping the alarm while half asleep.
+
+27   Sleep
+Take a 20-minute nap. Ask for another five minutes if needed.
+
+28   Sleep
+Use your usual wake-up time once you have a consistent alarm history.
+“wake me up as usual tomorrow”

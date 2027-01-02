@@ -1,0 +1,28 @@
+1
+00:00:03,600 --> 00:00:04,150
+[Bip]
+
+2
+00:00:04,300 --> 00:00:11,330
+Demain à cinq heures trente, réveil, à six heures, départ pour l'aéroport, à sept heures quarante-cinq, faire la queue pour embarquer.
+
+3
+00:00:12,690 --> 00:00:21,700
+Demain · 05:30 réveil, 06:00 départ pour l'aéroport, 07:45 faire la queue pour embarquer
+
+4
+00:00:21,750 --> 00:00:25,250
+Au bip, dites uniquement « Je confirme » ou « Je refuse ».
+
+5
+00:00:25,350 --> 00:00:25,850
+[Bip]
+
+6
+00:00:26,300 --> 00:00:27,750
+Je confirme
+
+7
+00:00:29,080 --> 00:00:36,660
+Alarmes créées
+

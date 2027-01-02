@@ -1,0 +1,52 @@
+1
+00:00:03,600 --> 00:00:04,100
+[Signalton]
+
+2
+00:00:04,200 --> 00:00:09,300
+Erinnere mich um 19 Uhr 55 an die Projektbesprechung.
+
+3
+00:00:10,580 --> 00:00:18,380
+19:55 · Projektbesprechung
+
+4
+00:00:18,450 --> 00:00:21,750
+Sagen Sie beim Signalton nur „Bestätigen“ oder „Jetzt abbrechen“.
+
+5
+00:00:21,850 --> 00:00:22,350
+[Signalton]
+
+6
+00:00:22,730 --> 00:00:24,230
+Bestätigen
+
+7
+00:00:25,230 --> 00:00:33,030
+Wecker gespeichert
+
+8
+00:00:33,330 --> 00:00:34,930
+Später
+
+9
+00:00:34,930 --> 00:00:36,930
+[Weckton]
+
+10
+00:00:37,010 --> 00:00:42,580
+19:55 · Projektbesprechung
+
+11
+00:00:42,730 --> 00:00:43,210
+[Signalton]
+
+12
+00:00:43,640 --> 00:00:44,940
+Stopp.
+
+13
+00:00:46,140 --> 00:00:48,640
+Wecker gestoppt
+

@@ -1,0 +1,24 @@
+Alarme vocale
+Une phrase, plusieurs alarmes.
+Indiquez les horaires et les tâches. Écoutez le récapitulatif, confirmez après le bip et laissez l’alarme vous rappeler quoi faire.
+
+Vol du matin
+Demain à cinq heures trente, réveil, à six heures, départ pour l'aéroport, à sept heures quarante-cinq, faire la queue pour embarquer.
+
+Rituel du soir
+Tous les soirs à vingt et une heures trente, se laver, à vingt-deux heures, se coucher.
+
+Examen blanc
+Demain à huit heures cinquante-cinq, distribuer les sujets, à neuf heures, commencer l'examen, à dix heures quarante, collecter les copies.
+
+Revue de projet
+Rappelle-moi à 19 heures 53 de participer à la revue de projet.
+
+Ne pas déranger
+La réunion se prolonge ? Touchez la cloche barrée pour suspendre les alarmes de l’app. Touchez-la à nouveau pour les réactiver.
+
+Vibreur
+À la bibliothèque, choisissez le vibreur et la pulsation lumineuse. Sur écran verrouillé, les réglages système s’appliquent.
+
+Écran d’un iPhone 13. La voix de l’utilisateur est simulée par Microsoft TTS. Le son de l’app est capté au micro. Les attentes sont raccourcies. La vidéo ne restitue pas les vibrations physiques.
+L’heure de capture figure en bas. L’iPhone affiche 09:41 en haut.

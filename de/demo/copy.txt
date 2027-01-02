@@ -1,0 +1,24 @@
+Sprachwecker
+Ein Satz, mehrere Wecker.
+Uhrzeiten und Aufgaben nennen, die Vorschau anhören und nach dem Signal bestätigen. Zur Weckzeit sagt die App, was ansteht.
+
+Früher Flug
+Morgen um fünf Uhr dreißig aufstehen, um sechs Uhr zum Flughafen fahren, um sieben Uhr fünfundvierzig am Flugsteig anstellen.
+
+Abendroutine
+Jeden Abend um einundzwanzig Uhr dreißig waschen, um zweiundzwanzig Uhr schlafen gehen.
+
+Probeprüfung
+Morgen um acht Uhr fünfundfünfzig die Aufgaben verteilen, um neun Uhr die Prüfung starten, um zehn Uhr vierzig die Arbeiten einsammeln.
+
+Projektbesprechung
+Erinnere mich um 19 Uhr 55 an die Projektbesprechung.
+
+Nicht stören
+Die Sitzung dauert länger? Die durchgestrichene Glocke pausiert alle Wecker der App. Erneutes Tippen aktiviert sie wieder.
+
+Vibration
+In der Bibliothek Vibration und sanfte Lichtimpulse wählen. Auf dem Sperrbildschirm gelten die Systemeinstellungen.
+
+Aufnahmen vom iPhone 13. Microsoft TTS spricht die Nutzerrolle. Der App-Ton wurde per Mikrofon aufgenommen. Wartezeiten sind gekürzt. Vibration ist im Video nicht fühlbar.
+Aufnahmezeit unten. Die Statusleiste zeigt durchgehend 09:41.

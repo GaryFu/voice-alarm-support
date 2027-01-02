@@ -1,0 +1,28 @@
+1
+00:00:03,600 --> 00:00:04,150
+[Tono]
+
+2
+00:00:04,300 --> 00:00:11,220
+Mañana a las cinco y media despertarme, a las seis salir para el aeropuerto, a las siete y cuarenta y cinco hacer cola para embarcar.
+
+3
+00:00:12,580 --> 00:00:20,900
+Mañana · 05:30 despertarme, 06:00 salir para el aeropuerto, 07:45 hacer cola para embarcar
+
+4
+00:00:20,950 --> 00:00:24,450
+Al oír el tono, diga solo «Confirmar» o «Rechazar».
+
+5
+00:00:24,550 --> 00:00:25,050
+[Tono]
+
+6
+00:00:25,530 --> 00:00:26,980
+Confirmar
+
+7
+00:00:28,310 --> 00:00:36,320
+Alarmas creadas
+

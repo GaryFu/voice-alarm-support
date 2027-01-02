@@ -1,0 +1,28 @@
+1
+00:00:03,600 --> 00:00:04,150
+[Bip]
+
+2
+00:00:04,300 --> 00:00:11,560
+Demain à huit heures cinquante-cinq, distribuer les sujets, à neuf heures, commencer l'examen, à dix heures quarante, collecter les copies.
+
+3
+00:00:12,920 --> 00:00:22,050
+Demain · 08:55 distribuer les sujets, 09:00 commencer l’examen, 10:40 collecter les copies
+
+4
+00:00:22,100 --> 00:00:25,600
+Au bip, dites uniquement « Je confirme » ou « Je refuse ».
+
+5
+00:00:25,700 --> 00:00:26,200
+[Bip]
+
+6
+00:00:26,650 --> 00:00:28,100
+Je confirme
+
+7
+00:00:29,430 --> 00:00:37,360
+Alarmes créées
+

@@ -1,0 +1,28 @@
+1
+00:00:03,600 --> 00:00:04,150
+[Signalton]
+
+2
+00:00:04,300 --> 00:00:12,990
+Morgen um acht Uhr fünfundfünfzig die Aufgaben verteilen, um neun Uhr die Prüfung starten, um zehn Uhr vierzig die Arbeiten einsammeln.
+
+3
+00:00:14,350 --> 00:00:26,050
+Morgen · 08:55 die Aufgaben verteilen, 09:00 die Prüfung starten, 10:40 die Arbeiten einsammeln
+
+4
+00:00:26,100 --> 00:00:29,600
+Sagen Sie beim Signalton nur „Bestätigen“ oder „Jetzt abbrechen“.
+
+5
+00:00:29,700 --> 00:00:30,200
+[Signalton]
+
+6
+00:00:30,650 --> 00:00:32,100
+Bestätigen
+
+7
+00:00:33,430 --> 00:00:40,870
+Wecker erstellt
+

@@ -1,0 +1,90 @@
+Alarma de voz · 28 ejemplos cotidianos
+
+01   Trabajo
+Antes de salir, consulta la próxima alarma.
+“cuánto falta para mi próxima alarma”
+
+02   Trabajo
+Programa una alarma para la revisión del proyecto a las veinte horas y treinta y seis minutos.
+
+03   Trabajo
+¿Se alarga la reunión? Toca la campana tachada para pausar las alarmas de la app. Vuelve a tocarla para reanudarlas.
+
+04   Trabajo
+Entrega el informe a las 16:50 y reserva diez minutos para revisar los adjuntos.
+
+05   Trabajo
+Comprueba si coinciden las alarmas del curso y de la reunión semanal.
+“comprueba si hay alarmas duplicadas”
+
+06   Trabajo
+Permite el acceso al calendario y programa un aviso 15 minutos antes de la próxima cita.
+“avísame 15 minutos antes de mi próximo evento”
+
+07   Viajes
+Mañana a las cinco y media despertarme, a las seis salir para el aeropuerto, a las siete y cuarenta y cinco hacer cola para embarcar.
+
+08   Viajes
+Sal para la estación a las 16:55 con tiempo para buscar el andén.
+
+09   Viajes
+Graba una lista para el viaje: documento de identidad, permiso de conducir y tarjeta de acceso.
+
+10   Viajes
+En un viaje de trabajo, escucha el tiempo local y la primera cita importada al despertar.
+
+11   Turnos
+Despiértate a las 6:30 de lunes a viernes, salvo los miércoles a las 7:00. Revisa las dos reglas.
+
+12   Turnos
+¿Trabajas el sábado tras un festivo? Revisa el calendario laboral regional.
+
+13   Turnos
+Un día libre. Omite solo la próxima alarma sin cambiar las siguientes.
+“sáltate solo la próxima alarma”
+
+14   Turnos
+Mañana entras antes. Adelanta la alarma de las 7:00 a las 6:30 y revisa la fecha.
+
+15   Estudio
+En la biblioteca, usa la vibración y la luz suave. Con la pantalla bloqueada se aplican los ajustes del sistema.
+
+16   Estudio
+Lee un capítulo a las 20:30. Escucha el aviso y detén la alarma por voz en la app.
+
+17   Estudio
+Programa un aviso dentro de 90 minutos para revisar las respuestas.
+
+18   Estudio
+Clase de idiomas los martes y jueves a las 19:00. Marca los dos días.
+
+19   Estudio
+Mañana a las ocho y cincuenta y cinco, repartir los exámenes. A las nueve, empezar el examen. A las diez y cuarenta, recoger los exámenes.
+
+20   Familia
+Recoge a los niños a las 16:00 todos los días. Cuenta con el trayecto.
+
+21   Familia
+Graba un saludo y alterna las voces de la familia según el día.
+
+22   Familia
+¿Excursión mañana? Adelanta el despertador media hora.
+
+23   Familia
+Al terminar una rutina temporal, desactiva todas las alarmas. Comprueba cuántas son antes de confirmar.
+
+24   Descanso
+Cada noche a las nueve y media, lavarme los dientes, a las diez, ir a la cama.
+
+25   Descanso
+Para dormir ocho horas y levantarte a las 7:00, acuéstate a las 23:00 y prepárate a las 22:30.
+
+26   Descanso
+Elige una operación matemática para no apagar la alarma medio dormido.
+
+27   Descanso
+Descansa veinte minutos. Si hace falta, pide cinco minutos más.
+
+28   Descanso
+Usa tu hora habitual cuando tengas un historial regular.
+“despiértame mañana como siempre”

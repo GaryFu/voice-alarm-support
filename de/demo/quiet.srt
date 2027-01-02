@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:03,300
+Die Besprechung dauert länger. Ich pausiere meine Wecker.
+
+2
+00:00:03,300 --> 00:00:06,800
+Durchgestrichene Glocke antippen.
+
+3
+00:00:06,800 --> 00:00:11,000
+Wecker der App pausiert.
+
+4
+00:00:11,000 --> 00:00:14,500
+Später · Protokoll prüfen
+
+5
+00:00:14,500 --> 00:00:18,600
+Kein Ton, keine Ansage.
+
+6
+00:00:18,600 --> 00:00:21,700
+Fertig. Ich schalte sie wieder ein.
+
+7
+00:00:21,700 --> 00:00:24,000
+Glocke erneut antippen.
+
+8
+00:00:24,000 --> 00:00:29,000
+Wecker wieder aktiv.
+

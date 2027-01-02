@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:03,350
+À la bibliothèque, je passe en mode vibreur.
+
+2
+00:00:03,350 --> 00:00:06,700
+Touchez l’icône du téléphone.
+
+3
+00:00:06,700 --> 00:00:11,000
+Vibreur activé.
+
+4
+00:00:11,000 --> 00:00:14,500
+Plus tard · retour des livres
+
+5
+00:00:14,500 --> 00:00:18,000
+Il est temps de les rendre.
+
+6
+00:00:18,000 --> 00:00:21,500
+L’écran s’éclaire doucement.
+
+7
+00:00:21,500 --> 00:00:24,000
+Je dois rendre mes livres.
+
+8
+00:00:24,000 --> 00:00:27,000
+Touchez Arrêter.
+
+9
+00:00:27,000 --> 00:00:30,000
+Retouchez le téléphone.
+
+10
+00:00:30,000 --> 00:00:36,904
+Alertes réactivées.
+

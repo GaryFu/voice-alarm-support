@@ -1,0 +1,28 @@
+1
+00:00:03,600 --> 00:00:04,150
+[Tono]
+
+2
+00:00:04,300 --> 00:00:08,820
+Cada noche a las nueve y media, lavarme los dientes, a las diez, ir a la cama.
+
+3
+00:00:10,180 --> 00:00:15,350
+Cada noche · 21:30 lavarme los dientes, 22:00 ir a la cama
+
+4
+00:00:15,400 --> 00:00:18,900
+Al oír el tono, diga solo «Confirmar» o «Rechazar».
+
+5
+00:00:19,000 --> 00:00:19,500
+[Tono]
+
+6
+00:00:20,000 --> 00:00:21,450
+Confirmar
+
+7
+00:00:22,780 --> 00:00:30,200
+Alarmas creadas
+

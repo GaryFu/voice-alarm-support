@@ -1,0 +1,24 @@
+Voice Alarm
+One sentence. Several alarms.
+Name each time and task. Check what you heard, confirm after the beep, and hear what’s next when the alarm rings.
+
+Early flight
+Tomorrow at five thirty wake me up, at six leave for the airport, at seven forty five get in line at the gate.
+
+Bedtime routine
+Every evening at nine thirty, wash up. At ten, go to bed.
+
+Mock exam
+Tomorrow at eight fifty-five, hand out the papers. At nine, start the exam. At ten forty, collect the papers.
+
+Project review
+Remind me at 7:51 PM to join the project review meeting.
+
+Do Not Disturb
+Meeting running late? Pause all app alarms with the crossed-out bell. Tap again to resume.
+
+Vibration
+In the library, switch to vibration and a soft screen pulse. Lock Screen alerts depend on system settings.
+
+iPhone 13 screen recordings. Microsoft TTS plays the user. App audio comes from a room microphone. Waiting time is shortened. Video cannot reproduce physical vibration.
+Recording time is shown below. The iPhone status bar stays at 09:41.

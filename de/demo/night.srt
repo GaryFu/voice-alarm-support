@@ -1,0 +1,28 @@
+1
+00:00:03,600 --> 00:00:04,150
+[Signalton]
+
+2
+00:00:04,300 --> 00:00:10,370
+Jeden Abend um einundzwanzig Uhr dreißig waschen, um zweiundzwanzig Uhr schlafen gehen.
+
+3
+00:00:11,730 --> 00:00:19,980
+Jeden Abend · 21:30 Waschen, 22:00 schlafen gehen
+
+4
+00:00:20,020 --> 00:00:23,520
+Sagen Sie beim Signalton nur „Bestätigen“ oder „Jetzt abbrechen“.
+
+5
+00:00:23,620 --> 00:00:24,120
+[Signalton]
+
+6
+00:00:24,630 --> 00:00:26,080
+Bestätigen
+
+7
+00:00:27,410 --> 00:00:35,870
+Wecker erstellt
+

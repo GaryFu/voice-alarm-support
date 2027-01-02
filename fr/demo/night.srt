@@ -1,0 +1,28 @@
+1
+00:00:03,600 --> 00:00:04,150
+[Bip]
+
+2
+00:00:04,300 --> 00:00:08,780
+Tous les soirs à vingt et une heures trente, se laver, à vingt-deux heures, se coucher.
+
+3
+00:00:10,140 --> 00:00:15,750
+Tous les soirs · 21:30 se laver, 22:00 se coucher
+
+4
+00:00:15,800 --> 00:00:19,300
+Au bip, dites uniquement « Je confirme » ou « Je refuse ».
+
+5
+00:00:19,400 --> 00:00:19,900
+[Bip]
+
+6
+00:00:20,350 --> 00:00:21,800
+Je confirme
+
+7
+00:00:23,130 --> 00:00:30,730
+Alarmes créées
+

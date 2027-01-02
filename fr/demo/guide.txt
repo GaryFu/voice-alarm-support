@@ -1,0 +1,90 @@
+Alarme vocale · 28 exemples du quotidien
+
+01   Bureau
+Avant de partir, vérifiez la prochaine alarme.
+“dans combien de temps sonne mon prochain réveil”
+
+02   Bureau
+Rappelle-moi à 19 heures 53 de participer à la revue de projet.
+
+03   Bureau
+La réunion se prolonge ? Touchez la cloche barrée pour suspendre les alarmes de l’app. Touchez-la à nouveau pour les réactiver.
+
+04   Bureau
+Envoyez le rapport à 16 h 50 pour garder dix minutes de vérification.
+
+05   Bureau
+Vérifiez si les alarmes de la formation et de la réunion hebdomadaire coïncident.
+“vérifie les doublons de réveil”
+
+06   Bureau
+Autorisez l’accès au calendrier et prévoyez un rappel 15 minutes avant le prochain événement.
+“rappelle-moi 15 minutes avant mon prochain rendez-vous”
+
+07   Voyages
+Demain à cinq heures trente, réveil, à six heures, départ pour l'aéroport, à sept heures quarante-cinq, faire la queue pour embarquer.
+
+08   Voyages
+Partez pour la gare à 16 h 55. Prévoyez le temps de trouver le quai.
+
+09   Voyages
+Enregistrez un mémo avant le départ : papiers, permis et badge.
+
+10   Voyages
+En déplacement pour un salon, écoutez la météo locale et le premier rendez-vous importé au réveil.
+
+11   Horaires
+Réveil à 6 h 30 en semaine, sauf le mercredi à 7 h. Vérifiez les deux répétitions.
+
+12   Horaires
+Samedi travaillé après un jour férié ? Vérifiez le calendrier régional avant de valider.
+
+13   Horaires
+Un jour de congé ? Sautez la prochaine sonnerie sans modifier les suivantes.
+“laisse-moi dormir au prochain réveil”
+
+14   Horaires
+Prise de poste avancée demain. Passez de 7 h à 6 h 30 et vérifiez la date.
+
+15   Études
+À la bibliothèque, choisissez le vibreur et la pulsation lumineuse. Sur écran verrouillé, les réglages système s’appliquent.
+
+16   Études
+À 20 h 30, lisez un chapitre. Écoutez le rappel et arrêtez l’alarme à la voix dans l’app.
+
+17   Études
+Prévoyez un rappel dans 90 minutes pour relire votre copie.
+
+18   Études
+Cours de langue à 19 h le mardi et le jeudi. Cochez les deux jours.
+
+19   Études
+Demain à huit heures cinquante-cinq, distribuer les sujets, à neuf heures, commencer l'examen, à dix heures quarante, collecter les copies.
+
+20   Famille
+À 16 h chaque jour, partez chercher les enfants en prévoyant le trajet.
+
+21   Famille
+Enregistrez un bonjour et changez de voix selon le jour de la semaine.
+
+22   Famille
+Randonnée demain ? Avancez le réveil de trente minutes.
+
+23   Famille
+À la fin d’une période spéciale, désactivez les alarmes. Vérifiez le nombre avant de confirmer.
+
+24   Sommeil
+Tous les soirs à vingt et une heures trente, se laver, à vingt-deux heures, se coucher.
+
+25   Sommeil
+Pour dormir huit heures avant un réveil à 7 h, couchez-vous à 23 h et préparez-vous à 22 h 30.
+
+26   Sommeil
+Choisissez un calcul pour éviter de couper le réveil en somnolant.
+
+27   Sommeil
+Faites une sieste de vingt minutes. Demandez cinq minutes de plus si nécessaire.
+
+28   Sommeil
+Demandez votre heure habituelle si vos réveils récents sont réguliers.
+“réveille-moi demain comme d’habitude”

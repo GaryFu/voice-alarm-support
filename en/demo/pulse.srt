@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:03,350
+I'm in the library. I'll switch to vibration.
+
+2
+00:00:03,350 --> 00:00:06,700
+Tap the phone icon.
+
+3
+00:00:06,700 --> 00:00:11,000
+Vibration mode on.
+
+4
+00:00:11,000 --> 00:00:14,500
+Later · books due
+
+5
+00:00:14,500 --> 00:00:18,000
+Time to return the books.
+
+6
+00:00:18,000 --> 00:00:21,500
+Watch the screen pulse.
+
+7
+00:00:21,500 --> 00:00:24,000
+Time to return my books.
+
+8
+00:00:24,000 --> 00:00:27,000
+Tap Stop.
+
+9
+00:00:27,000 --> 00:00:30,000
+Tap the phone icon again.
+
+10
+00:00:30,000 --> 00:00:36,882
+Normal alerts restored.
+

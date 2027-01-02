@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:03,300
+La réunion se prolonge. Je mets mes alarmes en pause.
+
+2
+00:00:03,300 --> 00:00:06,800
+Touchez la cloche barrée.
+
+3
+00:00:06,800 --> 00:00:11,000
+Alarmes de l’app en pause.
+
+4
+00:00:11,000 --> 00:00:14,500
+Plus tard · compte rendu
+
+5
+00:00:14,500 --> 00:00:18,600
+Ni sonnerie ni annonce.
+
+6
+00:00:18,600 --> 00:00:21,700
+C'est fini. Je réactive mes alarmes.
+
+7
+00:00:21,700 --> 00:00:24,000
+Retouchez la cloche.
+
+8
+00:00:24,000 --> 00:00:29,000
+Alertes réactivées.
+

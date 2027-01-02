@@ -1,0 +1,28 @@
+1
+00:00:03,600 --> 00:00:04,150
+[Signalton]
+
+2
+00:00:04,300 --> 00:00:12,740
+Morgen um fünf Uhr dreißig aufstehen, um sechs Uhr zum Flughafen fahren, um sieben Uhr fünfundvierzig am Flugsteig anstellen.
+
+3
+00:00:14,100 --> 00:00:25,420
+Morgen · 05:30 aufstehen, 06:00 zum Flughafen fahren, 07:45 am Flugsteig anstellen
+
+4
+00:00:25,470 --> 00:00:28,970
+Sagen Sie beim Signalton nur „Bestätigen“ oder „Jetzt abbrechen“.
+
+5
+00:00:29,070 --> 00:00:29,570
+[Signalton]
+
+6
+00:00:30,100 --> 00:00:31,550
+Bestätigen
+
+7
+00:00:32,880 --> 00:00:40,390
+Wecker erstellt
+

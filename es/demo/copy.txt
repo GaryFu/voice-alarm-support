@@ -1,0 +1,24 @@
+Alarma de voz
+Una frase, varias alarmas.
+Di la hora y la tarea de cada alarma. Escucha el resumen y confirma tras el tono. Cuando suene, sabrás qué hacer.
+
+Vuelo temprano
+Mañana a las cinco y media despertarme, a las seis salir para el aeropuerto, a las siete y cuarenta y cinco hacer cola para embarcar.
+
+Rutina nocturna
+Cada noche a las nueve y media, lavarme los dientes, a las diez, ir a la cama.
+
+Simulacro de examen
+Mañana a las ocho y cincuenta y cinco, repartir los exámenes. A las nueve, empezar el examen. A las diez y cuarenta, recoger los exámenes.
+
+Revisión del proyecto
+Programa una alarma para la revisión del proyecto a las veinte horas y treinta y seis minutos.
+
+No molestar
+¿Se alarga la reunión? Toca la campana tachada para pausar las alarmas de la app. Vuelve a tocarla para reanudarlas.
+
+Vibración
+En la biblioteca, usa la vibración y la luz suave. Con la pantalla bloqueada se aplican los ajustes del sistema.
+
+Grabaciones de un iPhone 13. Microsoft TTS simula al usuario. El audio de la app se grabó con un micrófono. Se acortaron las esperas. El vídeo no transmite la vibración física.
+Hora de grabación abajo. La barra superior muestra las 09:41.

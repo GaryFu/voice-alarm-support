@@ -1,0 +1,28 @@
+1
+00:00:03,600 --> 00:00:04,150
+[Beep]
+
+2
+00:00:04,300 --> 00:00:13,200
+Tomorrow at eight fifty-five, hand out the papers. At nine, start the exam. At ten forty, collect the papers.
+
+3
+00:00:14,560 --> 00:00:21,770
+Tomorrow · 08:55 hand out the papers, 09:00 start the exam, 10:40 collect the papers
+
+4
+00:00:21,820 --> 00:00:25,320
+At the beep, say only “Confirm” or “Cancel it”.
+
+5
+00:00:25,420 --> 00:00:25,920
+[Beep]
+
+6
+00:00:26,380 --> 00:00:27,830
+Confirm
+
+7
+00:00:29,160 --> 00:00:36,570
+Alarms created
+

@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:03,300
+The meeting's running late. I'll pause my alarms.
+
+2
+00:00:03,300 --> 00:00:06,800
+Tap the crossed-out bell.
+
+3
+00:00:06,800 --> 00:00:11,000
+App alarms paused.
+
+4
+00:00:11,000 --> 00:00:14,500
+Later · meeting notes due
+
+5
+00:00:14,500 --> 00:00:18,600
+No ring or spoken alert.
+
+6
+00:00:18,600 --> 00:00:21,700
+We're done. I'll turn them back on.
+
+7
+00:00:21,700 --> 00:00:24,000
+Tap the bell again.
+
+8
+00:00:24,000 --> 00:00:29,000
+Normal alerts restored.
+

@@ -1,0 +1,28 @@
+1
+00:00:03,600 --> 00:00:04,150
+[Beep]
+
+2
+00:00:04,300 --> 00:00:10,770
+Tomorrow at five thirty wake me up, at six leave for the airport, at seven forty five get in line at the gate.
+
+3
+00:00:12,130 --> 00:00:19,530
+Tomorrow · 05:30 wake me up, 06:00 leave for the airport, 07:45 get in line at the gate
+
+4
+00:00:19,570 --> 00:00:23,070
+At the beep, say only “Confirm” or “Cancel it”.
+
+5
+00:00:23,180 --> 00:00:23,680
+[Beep]
+
+6
+00:00:24,130 --> 00:00:25,580
+Confirm
+
+7
+00:00:26,910 --> 00:00:34,800
+Alarms created
+

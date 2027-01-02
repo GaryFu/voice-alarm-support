@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:03,350
+En la biblioteca, prefiero el modo vibración.
+
+2
+00:00:03,350 --> 00:00:06,700
+Toca el icono del móvil.
+
+3
+00:00:06,700 --> 00:00:11,000
+Vibración activada.
+
+4
+00:00:11,000 --> 00:00:14,500
+Más tarde · devolver libros
+
+5
+00:00:14,500 --> 00:00:18,000
+Hora de devolver los libros.
+
+6
+00:00:18,000 --> 00:00:21,500
+La pantalla se ilumina.
+
+7
+00:00:21,500 --> 00:00:24,000
+Voy a devolver los libros.
+
+8
+00:00:24,000 --> 00:00:27,000
+Toca Detener.
+
+9
+00:00:27,000 --> 00:00:30,000
+Vuelve a tocar el móvil.
+
+10
+00:00:30,000 --> 00:00:36,955
+Avisos reactivados.
+
